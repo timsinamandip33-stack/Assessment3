@@ -1,0 +1,27 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:     bat_landing_number   R-squared:                       0.028
+Model:                            OLS   Adj. R-squared:                  0.027
+Method:                 Least Squares   F-statistic:                     20.33
+Date:                Tue, 14 Oct 2025   Prob (F-statistic):           5.45e-13
+Time:                        23:31:37   Log-Likelihood:                -9867.0
+No. Observations:                2123   AIC:                         1.974e+04
+Df Residuals:                    2119   BIC:                         1.976e+04
+Df Model:                           3                                         
+Covariance Type:            nonrobust                                         
+======================================================================================
+                         coef    std err          t      P>|t|      [0.025      0.975]
+--------------------------------------------------------------------------------------
+const                 41.1262      3.270     12.578      0.000      34.714      47.538
+food_availability     -0.9006      0.835     -1.079      0.281      -2.538       0.736
+rat_present           -4.9609      1.266     -3.919      0.000      -7.443      -2.478
+hours_after_sunset    -1.0572      0.251     -4.218      0.000      -1.549      -0.566
+==============================================================================
+Omnibus:                      342.455   Durbin-Watson:                   0.375
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              586.412
+Skew:                           1.040   Prob(JB):                    4.60e-128
+Kurtosis:                       4.516   Cond. No.                         42.2
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
